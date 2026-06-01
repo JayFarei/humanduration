@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "humanduration"
-version = "0.1.0"
+version = "0.2.0"
 description = "Parse human durations like '1h30m' into seconds."
 requires-python = ">=3.8"
 
